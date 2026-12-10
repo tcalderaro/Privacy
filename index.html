@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Lucy Assistant</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#161a21; --txt:#e6e8ec; --muted:#9aa3af;
+    --line:#242a34; --accent:#8b5cf6;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#f6f7f9; --card:#fff; --txt:#1a1d23; --muted:#5c6470;
+           --line:#e3e6ea; --accent:#6d3bd8; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--txt);
+    font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  main{max-width:720px; margin:0 auto; padding:56px 24px 80px}
+  .badge{
+    display:inline-block; font-size:12px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--accent); border:1px solid var(--line); border-radius:999px;
+    padding:4px 12px; margin-bottom:20px;
+  }
+  h1{font-size:clamp(26px,5vw,34px); line-height:1.2; margin:0 0 8px; letter-spacing:-.02em}
+  .sub{color:var(--muted); font-size:14px; margin:0 0 36px}
+  section{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:22px 24px; margin-bottom:14px;
+  }
+  h2{font-size:15px; margin:0 0 10px; letter-spacing:.01em}
+  p,li{font-size:15px; margin:0 0 10px}
+  p:last-child, ul:last-child{margin-bottom:0}
+  ul{padding-left:20px; margin:0 0 10px}
+  li{margin-bottom:6px}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:13px;
+    background:rgba(139,92,246,.10); padding:2px 6px; border-radius:5px;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  footer{color:var(--muted); font-size:13px; margin-top:28px; text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">Uso privado e pessoal</span>
+  <h1>Política de Privacidade</h1>
+  <p class="sub">Lucy Assistant · Última atualização: 10 de dezembro de 2026</p>
+
+  <section>
+    <h2>1. O que é este aplicativo</h2>
+    <p>
+      O <strong>Lucy Assistant</strong> é uma integração pessoal de uso privado, operada por
+      Tiago Calderaro exclusivamente em seu próprio servidor. O aplicativo não é oferecido ao
+      público, não possui cadastro e não tem outros usuários além do próprio titular.
+    </p>
+  </section>
+
+  <section>
+    <h2>2. Dados do Google acessados</h2>
+    <p>O aplicativo solicita <strong>um único escopo</strong>:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/calendar</code></li>
+    </ul>
+    <p>
+      Esse escopo é usado unicamente para criar, listar e remover eventos na agenda do próprio
+      titular. O aplicativo <strong>não</strong> acessa Gmail, Drive, Contatos, Planilhas,
+      Documentos ou qualquer outro serviço do Google.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Armazenamento e segurança</h2>
+    <p>
+      O token de acesso é armazenado em servidor privado do titular, sem exposição pública e
+      sem compartilhamento de credenciais. O token é usado exclusivamente para as operações de
+      agenda descritas acima.
+    </p>
+  </section>
+
+  <section>
+    <h2>4. Compartilhamento</h2>
+    <p>
+      Nenhum dado é vendido, alugado, compartilhado, cedido ou transferido a terceiros. Não há
+      uso publicitário, rastreamento, perfilamento ou análise comportamental.
+    </p>
+  </section>
+
+  <section>
+    <h2>5. Retenção e exclusão</h2>
+    <p>
+      O titular pode revogar o acesso a qualquer momento em
+      <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.
+      Ao revogar, o acesso cessa imediatamente e os dados de autenticação armazenados podem ser
+      apagados.
+    </p>
+  </section>
+
+  <section>
+    <h2>6. Contato</h2>
+    <p>
+      Dúvidas sobre esta política:
+      <a href="mailto:tiagoocalderaroo@gmail.com">tiagoocalderaroo@gmail.com</a>
+    </p>
+  </section>
+
+  <footer>Lucy Assistant — integração pessoal, sem distribuição pública.</footer>
+</main>
+</body>
+</html>
